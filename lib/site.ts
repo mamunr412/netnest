@@ -8,7 +8,7 @@ export const site = {
   address: ["1001 S Main St, Ste 500", "Kalispell, MT 59901", "United States"],
   phone: { display: "+1 (929) 220-2945", tel: "+19292202945" },
   whatsapp: "https://wa.me/19292202945",
-  email: "contact@netnest.com",
+  email: "contact@netnestllc.com",
   founder: {
     name: "Shariear Mahabub Shipon",
     title: "Founder & Lead Audio Producer",
