@@ -1,69 +1,81 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import type { Metadata } from "next";
+import Link from "next/link";
+import Reveal from "@/components/Reveal";
+import CtaBand from "@/components/CtaBand";
+import Hero from "@/components/sections/Hero";
+import TrustBadges from "@/components/sections/TrustBadges";
+import Ticker from "@/components/sections/Ticker";
+import AboutPreview from "@/components/sections/AboutPreview";
+import SectionHead from "@/components/sections/SectionHead";
+import ServicesGrid from "@/components/sections/ServicesGrid";
+import ProcessSteps from "@/components/sections/ProcessSteps";
+import WhyChooseUs from "@/components/sections/WhyChooseUs";
+import { ShowCards } from "@/components/sections/ShowCards";
+import ReviewCards from "@/components/sections/ReviewCards";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: { absolute: "NETNEST LLC | Podcast Marketing & Promotion Agency" },
+  description:
+    "NETNEST LLC is a US podcast marketing and promotion agency helping podcasters grow on Spotify, Apple Podcasts, YouTube and social media with organic, data-driven promotion.",
+};
+
+export default function HomePage() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <Hero />
+      <TrustBadges />
+      <Ticker />
+      <AboutPreview />
+      <Reveal as="section" className="section section-alt" aria-labelledby="services-title">
+        <div className="container">
+          <SectionHead
+            eyebrow="Services"
+            title="Podcast marketing services"
+            titleId="services-title"
+            description="Everything you need to grow your podcast audience and build a thriving show."
+            action={
+              <Link className="btn btn-ghost" href="/services">
+                All services
+              </Link>
+            }
+          />
+          <ServicesGrid />
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </Reveal>
+      <ProcessSteps />
+      <WhyChooseUs />
+      <Reveal as="section" className="section" aria-labelledby="portfolio-title">
+        <div className="container">
+          <SectionHead
+            eyebrow="Portfolio"
+            title="Client shows"
+            titleId="portfolio-title"
+            description="Podcasts we promote for our clients."
+            action={
+              <Link className="btn btn-ghost" href="/portfolio">
+                View portfolio
+              </Link>
+            }
+          />
+          <ShowCards />
         </div>
-      </main>
-    </div>
+      </Reveal>
+      <Reveal as="section" className="section section-alt" aria-labelledby="reviews-title">
+        <div className="container">
+          <SectionHead
+            eyebrow="Reviews"
+            title="What clients say"
+            titleId="reviews-title"
+            action={
+              <Link className="btn btn-ghost" href="/reviews">
+                Read all reviews
+              </Link>
+            }
+          />
+          <ReviewCards limit={3} />
+        </div>
+      </Reveal>
+      <CtaBand />
+    </>
   );
 }
