@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Logo from "@/components/Logo";
-import { navLinks, site } from "@/lib/site";
+import { navLinks } from "@/lib/site";
 
 export default function Header() {
   const pathname = usePathname();
@@ -15,7 +15,8 @@ export default function Header() {
 
   useEffect(() => {
     const header = headerRef.current;
-    const onScroll = () => header?.classList.toggle("scrolled", window.scrollY > 4);
+    const onScroll = () =>
+      header?.classList.toggle("scrolled", window.scrollY > 4);
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpenPath(null);
     };
@@ -38,7 +39,7 @@ export default function Header() {
   return (
     <header className="site-header" ref={headerRef}>
       <div className="container header-inner">
-        <Logo />
+        <Logo eager />
         <nav aria-label="Primary">
           <ul className="nav-list">
             {navLinks.map((l) => (
@@ -51,9 +52,6 @@ export default function Header() {
           </ul>
         </nav>
         <div className="header-actions">
-          <a className="btn btn-ghost btn-sm" href={site.whatsapp} target="_blank" rel="noopener">
-            WhatsApp
-          </a>
           <Link className="btn btn-primary btn-sm" href="/contact">
             Talk to us
           </Link>
@@ -69,16 +67,22 @@ export default function Header() {
           </button>
         </div>
       </div>
-      <nav className={`mobile-menu${open ? " open" : ""}`} id="mobile-menu" aria-label="Mobile">
+      <nav
+        className={`mobile-menu${open ? " open" : ""}`}
+        id="mobile-menu"
+        aria-label="Mobile"
+      >
         {navLinks.map((l) => (
-          <Link key={l.href} className="m-link" href={l.href} aria-current={current(l.href)}>
+          <Link
+            key={l.href}
+            className="m-link"
+            href={l.href}
+            aria-current={current(l.href)}
+          >
             {l.label}
           </Link>
         ))}
         <div className="btn-row">
-          <a className="btn btn-ghost" href={site.whatsapp} target="_blank" rel="noopener">
-            WhatsApp
-          </a>
           <Link className="btn btn-primary" href="/contact">
             Talk to us
           </Link>

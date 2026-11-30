@@ -6,7 +6,11 @@ import { site } from "@/lib/site";
 
 export default function AboutPreview() {
   return (
-    <Reveal as="section" className="section" aria-labelledby="about-preview-title">
+    <Reveal
+      as="section"
+      className="section"
+      aria-labelledby="about-preview-title"
+    >
       <div className="container about-grid">
         <div className="founder">
           <div className="avatar" aria-hidden="true">
