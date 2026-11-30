@@ -6,7 +6,7 @@ import { mailto, site, tel } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact NETNEST LLC about podcast promotion: registered office in Kalispell, MT, email, phone and WhatsApp, plus a message form that opens your email app.",
+    "Contact NETNEST LLC about podcast promotion: registered office in Kalispell, MT, email and phone, plus a message form that opens your email app.",
 };
 
 export default function ContactPage() {
@@ -35,7 +35,7 @@ export default function ContactPage() {
               <a href={mailto}>{site.email}</a>
             </li>
             <li>
-              <h2>Phone &amp; WhatsApp</h2>
+              <h2>Phone</h2>
               <a href={tel}>{site.phone.display}</a>
             </li>
             <li>

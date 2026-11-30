@@ -44,9 +44,6 @@ export default function Footer() {
             </address>
             <a href={mailto}>{site.email}</a>
             <a href={tel}>{site.phone.display}</a>
-            <a href={site.whatsapp} target="_blank" rel="noopener">
-              WhatsApp
-            </a>
           </div>
           <div>
             <h2>Listen</h2>

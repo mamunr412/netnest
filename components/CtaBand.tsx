@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { addressInline, mailto, site, tel } from "@/lib/site";
 
 export default function CtaBand() {
   return (
@@ -13,15 +12,6 @@ export default function CtaBand() {
             <Link className="btn btn-primary" href="/contact">
               Talk to us
             </Link>
-            <a className="btn btn-light" href={site.whatsapp} target="_blank" rel="noopener">
-              Chat on WhatsApp
-            </a>
-          </div>
-          <div className="cta-contacts">
-            <a href={mailto}>{site.email}</a>
-            <a href={tel}>{site.phone.display}</a>
-            <span>{addressInline}</span>
-            <span className="name">{site.name}</span>
           </div>
         </div>
       </div>
