@@ -10,7 +10,7 @@ export default function CtaBand() {
             Ready to grow your podcast?
           </h2>
           <p className="mx-auto mb-8 mt-3 max-w-xl text-white/80">
-            Tell us about your show and we&apos;ll reply with a promotion plan.
+            Tell us about your show and we&apos;ll reply with a production plan.
           </p>
           <Link
             href="/contact"

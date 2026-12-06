@@ -10,7 +10,7 @@ export default function ProcessSteps({ alt = false }: { alt?: boolean }) {
       aria-labelledby="process-title"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHead eyebrow="Process" title="How we promote a show" titleId="process-title" />
+        <SectionHead eyebrow="Process" title="How we produce a show" titleId="process-title" />
         <ol className="m-0 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-4">
           {process.map((p, i) => (
             <li className="rounded-2xl border border-line bg-white p-6 shadow-sm shadow-navy-950/5 transition-all hover:border-brand-500/40 hover:shadow-md" key={p.title}>

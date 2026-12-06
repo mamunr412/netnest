@@ -8,7 +8,7 @@ const h = "mb-2 font-display text-xs font-semibold uppercase tracking-widest tex
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact NETNEST LLC about podcast promotion: registered office in Kalispell, MT, email and phone, plus a message form that opens your email app.",
+    "Contact NETNEST LLC about podcast production: registered office in Kalispell, MT, email and phone, plus a message form that opens your email app.",
 };
 
 export default function ContactPage() {
