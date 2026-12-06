@@ -82,20 +82,68 @@ export const mission =
 export const vision =
   "To be the growth partner independent podcasters and brands trust most: a digital agency where creative storytelling meets smart marketing, helping every show we work with build a loyal audience, a recognizable brand and lasting revenue.";
 
-export const tickerItems = [
-  "Spotify",
-  "Apple Podcasts",
-  "YouTube",
-  "Podcast SEO",
-  "Launch Campaigns",
-  "Cross-Promotion",
-  "Social Clips",
+
+export const heroStats = [
+  { value: "Organic Growth", label: "No bots, no fake streams", tone: "text-brand-600" },
+  { value: "Data-Driven", label: "Plans built on your show's analytics", tone: "text-navy-900" },
+  { value: "Spotify & Apple", label: "Platform-first promotion plus YouTube", tone: "text-ink" },
 ];
 
-export const platformChips = ["Spotify", "Apple Podcasts", "YouTube", "Social"];
+export type Package = {
+  id: string;
+  tier: string;
+  name: string;
+  description: string;
+  price: string;
+  badge?: string;
+  cta: string;
+  features: string[];
+};
 
-export const trustBadges = [
-  { title: "US registered LLC", sub: "NETNEST LLC" },
-  { title: "Spotify & Apple Podcasts", sub: "Platform-first promotion" },
-  { title: "Organic growth only", sub: "No bots or fake streams" },
+export const packages: Package[] = [
+  {
+    id: "starter",
+    tier: "Starter",
+    name: "Starter Growth",
+    description: "Ideal for solo hosts who want a cleaner listing and steady discovery on the major platforms.",
+    price: "$299",
+    cta: "Get Started",
+    features: [
+      "Podcast listing and show notes SEO optimization",
+      "Release management for up to 4 episodes per month",
+      "Spotify and Apple Podcasts keyword and category tuning",
+      "Monthly performance report",
+    ],
+  },
+  {
+    id: "growth",
+    tier: "Growth",
+    name: "Growth Promotion",
+    description: "Complete promotion across search, social and cross-promotion for growing shows.",
+    price: "$699",
+    badge: "Most Popular Plan",
+    cta: "Get Started",
+    features: [
+      "Everything in Starter Growth",
+      "2 social clips or audiograms per episode",
+      "Guest booking and promo swaps with related shows",
+      "Multi-channel syndication and newsletter swaps",
+      "Monthly report with clear next steps",
+    ],
+  },
+  {
+    id: "full",
+    tier: "Enterprise / Brand",
+    name: "Full-Cycle Campaign",
+    description: "White-glove launch and promotion management for brands, companies and podcast networks.",
+    price: "$1,499",
+    cta: "Inquire Now",
+    features: [
+      "Show launch campaign: trailer, first episodes and launch-week promotion",
+      "Dedicated promotion manager and creative direction",
+      "Weekly social clips, guest booking and cross-promotion",
+      "Audio post-production and show branding support",
+      "Full analytics reporting across all platforms",
+    ],
+  },
 ];

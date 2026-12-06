@@ -13,8 +13,8 @@ export default function ReviewsPage() {
   return (
     <>
       <PageHero title="Client reviews" subtitle="What podcasters say about working with NETNEST LLC." />
-      <section className="section tight-top" aria-labelledby="reviews-list-title">
-        <div className="container">
+      <section className="py-14 sm:py-20" aria-labelledby="reviews-list-title">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 id="reviews-list-title" className="sr-only">
             Client reviews
           </h2>

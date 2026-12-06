@@ -2,8 +2,8 @@ import { site } from "@/lib/site";
 
 export default function WhatsAppFloat() {
   return (
-    <a className="wa-float" href={site.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+    <a className="fixed bottom-4 right-4 z-30 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-xl shadow-black/40 transition-transform hover:scale-105 sm:bottom-5 sm:right-5" href={site.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg className="h-7 w-7" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
         <path
           fill="#fff"
           d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 28l7.13-1.87a12.03 12.03 0 0 0 4.91 1.04h.01C22.68 27.17 28 21.77 28 15.13 28 11.9 26.74 8.88 24.46 6.6A11.9 11.9 0 0 0 16.04 3zm0 21.98h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-3.8 1 1.02-3.7-.24-.38a9.97 9.97 0 0 1-1.53-5.3c0-5.52 4.5-10.02 10.04-10.02 2.68 0 5.2 1.05 7.09 2.94a9.95 9.95 0 0 1 2.93 7.09c0 5.53-4.5 10.03-10.03 10.03zm5.5-7.5c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.07-.12-.27-.2-.57-.35z"

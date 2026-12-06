@@ -6,6 +6,13 @@ import SectionHead from "@/components/sections/SectionHead";
 import { mission, services, team, vision } from "@/lib/content";
 import { mailto, site, tel } from "@/lib/site";
 
+const tints = [
+  "bg-navy-50 text-navy-900",
+  "bg-brand-50 text-brand-600",
+  "bg-brand-50 text-brand-600",
+  "bg-brand-50 text-brand-600",
+];
+
 export const metadata: Metadata = {
   title: "About",
   description:
@@ -16,75 +23,75 @@ export default function AboutPage() {
   return (
     <>
       <PageHero title="Empowering Voices Through Digital Audio Excellence" />
-      <Reveal as="section" className="section tight-top" aria-labelledby="mission-title">
-        <div className="container">
+      <Reveal as="section" className="py-14 sm:py-20" aria-labelledby="mission-title">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 id="mission-title" className="sr-only">
             Mission and vision
           </h2>
-          <div className="grid-2">
-            <article className="card mv-card">
-              <h3>Our Mission</h3>
-              <p>{mission}</p>
+          <div className="grid gap-6 md:grid-cols-2">
+            <article className="rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-7 sm:p-8">
+              <h3 className="mb-3 font-display text-xl font-bold text-ink">Our Mission</h3>
+              <p className="text-sm leading-relaxed text-ink-soft sm:text-base">{mission}</p>
             </article>
-            <article className="card mv-card">
-              <h3>Our Vision</h3>
-              <p>{vision}</p>
+            <article className="rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-7 sm:p-8">
+              <h3 className="mb-3 font-display text-xl font-bold text-ink">Our Vision</h3>
+              <p className="text-sm leading-relaxed text-ink-soft sm:text-base">{vision}</p>
             </article>
           </div>
         </div>
       </Reveal>
-      <Reveal as="section" className="section section-alt" aria-labelledby="what-title">
-        <div className="container">
+      <Reveal as="section" className="border-t border-line bg-paper-2 py-20 sm:py-24" aria-labelledby="what-title">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHead eyebrow="What we do" title="Our services" titleId="what-title" />
-          <ul className="svc-list">
+          <ul className="grid gap-4 sm:grid-cols-2">
             {services.map((s, i) => (
-              <li key={s.title}>
-                <span>{String(i + 1).padStart(2, "0")}</span>
+              <li key={s.title} className="flex items-center gap-4 rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-5 font-medium text-ink">
+                <span className="font-display text-sm font-bold text-brand-600">{String(i + 1).padStart(2, "0")}</span>
                 {s.title}
               </li>
             ))}
           </ul>
         </div>
       </Reveal>
-      <Reveal as="section" className="section" aria-labelledby="entity-title">
-        <div className="container entity-grid">
-          <div className="entity-copy">
-            <h2 id="entity-title">About the Entity &amp; Team</h2>
-            <p>
+      <Reveal as="section" className="border-t border-line py-20 sm:py-24" aria-labelledby="entity-title">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid items-start gap-12 lg:grid-cols-2">
+          <div className="space-y-6">
+            <h2 id="entity-title" className="font-display text-3xl font-bold text-ink">About the Entity &amp; Team</h2>
+            <p className="text-base leading-relaxed text-ink-soft">
               {site.name} is a registered United States digital media agency. Founded and led by audio production
               specialist and digital growth strategist {site.founder.name}, our boutique studio operates with a
               focused, hands-on approach. We collaborate directly with independent podcasters, enterprise clients, and
               content networks to manage production pipelines, optimize audio catalogs, and ensure seamless delivery
               across all major streaming services.
             </p>
-            <div className="person-card">
-              <div className="avatar" aria-hidden="true">
+            <div className="flex items-center gap-4 rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-5">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-navy-900 font-display font-bold text-white" aria-hidden="true">
                 {site.founder.initials}
               </div>
-              <div>
-                <strong>{site.founder.name}</strong>
-                <span>{site.founder.title}</span>
+              <div className="flex flex-col">
+                <strong className="text-ink">{site.founder.name}</strong>
+                <span className="text-sm text-ink-soft">{site.founder.title}</span>
               </div>
             </div>
           </div>
-          <div className="entity-table">
-            <h3>Business entity</h3>
-            <dl>
-              <div className="row">
-                <dt>Legal name</dt>
-                <dd>{site.name}</dd>
+          <div className="rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-6 sm:p-8">
+            <h3 className="mb-4 font-display text-xl font-bold text-ink">Business entity</h3>
+            <dl className="divide-y divide-line">
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Legal name</dt>
+                <dd className="text-sm text-ink sm:text-right">{site.name}</dd>
               </div>
-              <div className="row">
-                <dt>Entity type</dt>
-                <dd>{site.entityType}</dd>
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Entity type</dt>
+                <dd className="text-sm text-ink sm:text-right">{site.entityType}</dd>
               </div>
-              <div className="row">
-                <dt>Country</dt>
-                <dd>{site.country}</dd>
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Country</dt>
+                <dd className="text-sm text-ink sm:text-right">{site.country}</dd>
               </div>
-              <div className="row">
-                <dt>Registered address</dt>
-                <dd>
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Registered address</dt>
+                <dd className="text-sm text-ink sm:text-right">
                   {site.address.map((line, i) => (
                     <span key={line}>
                       {i > 0 && <br />}
@@ -93,33 +100,33 @@ export default function AboutPage() {
                   ))}
                 </dd>
               </div>
-              <div className="row">
-                <dt>Email</dt>
-                <dd>
-                  <a href={mailto}>{site.email}</a>
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Email</dt>
+                <dd className="text-sm text-ink sm:text-right">
+                  <a href={mailto} className="text-brand-600 hover:underline">{site.email}</a>
                 </dd>
               </div>
-              <div className="row">
-                <dt>Phone</dt>
-                <dd>
-                  <a href={tel}>{site.phone.display}</a>
+              <div className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Phone</dt>
+                <dd className="text-sm text-ink sm:text-right">
+                  <a href={tel} className="text-brand-600 hover:underline">{site.phone.display}</a>
                 </dd>
               </div>
             </dl>
           </div>
         </div>
       </Reveal>
-      <Reveal as="section" className="section section-alt" aria-labelledby="team-title">
-        <div className="container">
+      <Reveal as="section" className="border-t border-line bg-paper-2 py-20 sm:py-24" aria-labelledby="team-title">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHead eyebrow="Our team" title="Meet the team" titleId="team-title" />
-          <div className="grid-3">
+          <div className="grid gap-6 md:grid-cols-3">
             {team.map((t) => (
-              <Reveal as="article" className="card team-card" key={t.name}>
-                <div className={`avatar tint-${t.tint}`} aria-hidden="true">
+              <Reveal as="article" className="rounded-2xl border border-line bg-white shadow-sm shadow-navy-950/5 p-7 text-center" key={t.name}>
+                <div className={`mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full font-display text-lg font-bold ${tints[t.tint % tints.length]}`} aria-hidden="true">
                   {t.initials}
                 </div>
-                <h3>{t.name}</h3>
-                <p>{t.role}</p>
+                <h3 className="font-display text-lg font-bold text-ink">{t.name}</h3>
+                <p className="text-sm text-ink-soft">{t.role}</p>
               </Reveal>
             ))}
           </div>

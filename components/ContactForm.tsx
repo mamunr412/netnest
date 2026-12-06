@@ -3,6 +3,10 @@
 import type { FormEvent } from "react";
 import { site } from "@/lib/site";
 
+const labelCls = "mb-1.5 block text-xs font-semibold uppercase tracking-wider text-ink";
+const fieldCls =
+  "w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-muted focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20";
+
 export default function ContactForm() {
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -22,44 +26,48 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="form" id="contact-form" noValidate onSubmit={onSubmit}>
-      <div className="field">
-        <label htmlFor="name">
-          Name<span className="req" aria-hidden="true">*</span>
+    <form className="space-y-4" id="contact-form" noValidate onSubmit={onSubmit}>
+      <div>
+        <label className={labelCls} htmlFor="name">
+          Name<span aria-hidden="true"> *</span>
         </label>
-        <input id="name" name="name" type="text" placeholder="Jane Smith" autoComplete="name" required />
+        <input className={fieldCls} id="name" name="name" type="text" placeholder="Jane Smith" autoComplete="name" required />
       </div>
-      <div className="field">
-        <label htmlFor="email">
-          Email<span className="req" aria-hidden="true">*</span>
+      <div>
+        <label className={labelCls} htmlFor="email">
+          Email<span aria-hidden="true"> *</span>
         </label>
-        <input id="email" name="email" type="email" placeholder="you@example.com" autoComplete="email" required />
+        <input className={fieldCls} id="email" name="email" type="email" placeholder="you@example.com" autoComplete="email" required />
       </div>
-      <div className="field">
-        <label htmlFor="podcast">Podcast name (optional)</label>
-        <input id="podcast" name="podcast" type="text" placeholder="e.g. The Morning Mic" />
+      <div>
+        <label className={labelCls} htmlFor="podcast">Podcast name (optional)</label>
+        <input className={fieldCls} id="podcast" name="podcast" type="text" placeholder="e.g. The Morning Mic" />
       </div>
-      <div className="field">
-        <label htmlFor="subject">
-          Subject<span className="req" aria-hidden="true">*</span>
+      <div>
+        <label className={labelCls} htmlFor="subject">
+          Subject<span aria-hidden="true"> *</span>
         </label>
-        <input id="subject" name="subject" type="text" placeholder="e.g. Grow my podcast audience" required />
+        <input className={fieldCls} id="subject" name="subject" type="text" placeholder="e.g. Grow my podcast audience" required />
       </div>
-      <div className="field">
-        <label htmlFor="message">
-          Message<span className="req" aria-hidden="true">*</span>
+      <div>
+        <label className={labelCls} htmlFor="message">
+          Message<span aria-hidden="true"> *</span>
         </label>
         <textarea
+          className={`${fieldCls} min-h-32`}
           id="message"
           name="message"
           placeholder="Tell us about your show, your goals, and where you'd like help."
           required
         ></textarea>
       </div>
-      <button className="btn btn-primary" type="submit">
+      <button
+        className="w-full rounded-xl bg-brand-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/20 transition-all hover:bg-brand-700"
+        type="submit"
+      >
         Send message
       </button>
-      <p className="form-note">Sending opens your email app with your message ready.</p>
+      <p className="text-xs text-ink-muted">Sending opens your email app with your message ready.</p>
     </form>
   );
 }
