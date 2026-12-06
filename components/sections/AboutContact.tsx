@@ -20,7 +20,7 @@ export default function AboutContact() {
               About {site.name}
             </h2>
             <p className="text-base leading-relaxed text-ink-soft">
-              <strong className="text-ink">{site.name}</strong> is a United States registered digital media agency
+              <strong className="text-ink">{site.name}</strong> is a United States registered media and podcast production company
               led by {site.founder.name}, {site.founder.title}. {mission}
             </p>
             <ul className="grid gap-2 text-sm text-ink-soft sm:grid-cols-2">
@@ -89,7 +89,7 @@ export default function AboutContact() {
             <div className="rounded-2xl border border-line bg-white p-7 shadow-lg shadow-navy-950/5 sm:p-9">
               <h3 className="mb-2 font-display text-2xl font-bold text-ink">Start Growing Your Podcast</h3>
               <p className="mb-6 text-sm text-ink-soft">
-                Tell us about your show, release schedule and goals. We reply by email with a promotion plan.
+                Tell us about your show, release schedule and goals. We reply by email with a production plan.
               </p>
               <ContactForm />
             </div>

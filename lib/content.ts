@@ -1,27 +1,23 @@
 export const services = [
-  { title: "Podcast SEO & Audience Growth", text: "Data-driven search optimization across major streaming platforms (Spotify, Apple Podcasts) to drive organic listener discovery." },
-  { title: "Content Distribution & Promotion", text: "Strategic release management, show notes optimization, and multi-channel asset syndication." },
-  { title: "Social Clips & Audiograms", text: "Short video clips cut from each episode for Instagram, TikTok, YouTube Shorts and LinkedIn." },
-  { title: "Guest Booking & Cross-Promotion", text: "Placing hosts as guests on related podcasts and arranging promo swaps with shows in the same niche." },
-  { title: "Launch Campaigns", text: "Release plans for new shows: trailer, first episodes, listing setup and launch-week promotion." },
-  { title: "Analytics & Reporting", text: "Monthly reports from Spotify for Podcasters and Apple Podcasts Connect, with clear next steps for each release." },
-  { title: "Audio Engineering & Post-Production", text: "Full-cycle audio clean-up, mixing, mastering, and sound staging for broadcast-ready episodes." },
-  { title: "Show Identity & Branding", text: "Crafting memorable visual identities, cover art, and strategic messaging for podcasts." },
+  { title: "End-to-End Podcast Production", text: "Concept development, scripting, voice production and complete episode creation, from first idea to finished show." },
+  { title: "Audio Engineering & Mastering", text: "Background noise removal, voice clarity, sound design and background music balancing (music ducking), mastered to platform loudness standards." },
+  { title: "Multi-Platform Distribution & RSS Management", text: "Feed setup on Spotify, Apple Podcasts, Libsyn, Spreaker and Podbean, plus dynamic ad-slot configuration (pre-roll, mid-roll, post-roll)." },
+  { title: "Podcast SEO & Organic Growth", text: "Episode title and description optimization for search on every major platform, building a real, organic audience." },
 ];
 
 export const process = [
-  { title: "Show audit", text: "We review your listing, artwork, episode titles and current audience before planning anything." },
-  { title: "Campaign plan", text: "A written plan for each release: target listeners, platforms, keywords and timeline." },
-  { title: "Promotion", text: "Listing optimization, social clips, newsletter swaps and guest spots on related shows." },
-  { title: "Reporting", text: "Monthly reports from Spotify for Podcasters and Apple Podcasts Connect, so you see what moved." },
+  { title: "Discovery & concept", text: "We review your goals, audience and format, then shape the show concept and episode plan." },
+  { title: "Scripting & recording", text: "Episode outlines, scripts and voice production, recorded or produced to a consistent standard." },
+  { title: "Editing & mastering", text: "Noise removal, voice clarity, sound design, music ducking and loudness mastering for every episode." },
+  { title: "Publishing & growth", text: "RSS setup, distribution to Spotify, Apple Podcasts and other hosts, ad-slot configuration and episode SEO." },
 ];
 
 export const whyChooseUs = [
-  { title: "Organic growth only", text: "Real listeners through SEO, social and cross-promotion. No bots, no fake streams." },
-  { title: "Data-driven approach", text: "Every plan is based on your show's analytics and platform best practices." },
-  { title: "Personalized service", text: "Plans built around your niche, audience and goals." },
-  { title: "Platform expertise", text: "Hands-on experience with Spotify, Apple Podcasts and YouTube listings." },
-  { title: "Transparent reporting", text: "Monthly reports you can check against your own dashboards." },
+  { title: "Production under one roof", text: "Scripting, voice, editing, mastering and distribution handled by one team." },
+  { title: "Broadcast-ready audio", text: "Clean, balanced episodes mastered to platform loudness standards." },
+  { title: "Platform expertise", text: "Hands-on with Spotify, Apple Podcasts, Libsyn, Spreaker and Podbean feeds." },
+  { title: "Organic growth only", text: "Episode SEO and real listeners. No bots, no fake streams." },
+  { title: "Clear deliverables", text: "Fixed monthly packages with defined episode counts and turnaround." },
   { title: "Registered US business", text: "NETNEST LLC, with a registered US office and written agreements." },
 ];
 
@@ -68,25 +64,24 @@ export const team = [
 ];
 
 export const aboutBullets = [
-  "Podcast growth & promotion",
-  "Data-driven strategies",
-  "Cross-platform promotion",
-  "Audience engagement",
-  "SEO & discoverability",
-  "Monetization guidance",
+  "End-to-end podcast production",
+  "Audio engineering & mastering",
+  "Scripting & voice production",
+  "Multi-platform distribution & RSS",
+  "Dynamic ad-slot setup",
+  "Podcast SEO & organic growth",
 ];
 
 export const mission =
-  "At NETNEST LLC, our mission is to help podcasters and brands get heard. We combine podcast SEO, social promotion, launch campaigns and data-driven audience growth to put great shows in front of the listeners who will love them, and we report on every step so you always know what's working.";
+  "At NETNEST LLC, our mission is to make professional podcast production simple for brands and creators. We handle concept, scripting, voice production, audio engineering and multi-platform distribution, so every episode sounds polished and reaches its audience on the platforms that matter.";
 
 export const vision =
-  "To be the growth partner independent podcasters and brands trust most: a digital agency where creative storytelling meets smart marketing, helping every show we work with build a loyal audience, a recognizable brand and lasting revenue.";
-
+  "To be the production studio independent creators and brands trust most: one team that takes a show from idea to published episode, with studio-grade audio and clear, fixed-price packages.";
 
 export const heroStats = [
-  { value: "Organic Growth", label: "No bots, no fake streams", tone: "text-brand-600" },
-  { value: "Data-Driven", label: "Plans built on your show's analytics", tone: "text-navy-900" },
-  { value: "Spotify & Apple", label: "Platform-first promotion plus YouTube", tone: "text-ink" },
+  { value: "End-to-End", label: "From concept to published episode", tone: "text-brand-600" },
+  { value: "Studio-Grade Audio", label: "Noise removal, mixing & mastering", tone: "text-navy-900" },
+  { value: "Multi-Platform", label: "Spotify, Apple Podcasts, Libsyn & more", tone: "text-ink" },
 ];
 
 export type Package = {
@@ -104,46 +99,46 @@ export const packages: Package[] = [
   {
     id: "starter",
     tier: "Starter",
-    name: "Starter Growth",
-    description: "Ideal for solo hosts who want a cleaner listing and steady discovery on the major platforms.",
+    name: "Starter Edit",
+    description: "For hosts who record their own episodes and need clean, professional editing.",
     price: "$299",
     cta: "Get Started",
     features: [
-      "Podcast listing and show notes SEO optimization",
-      "Release management for up to 4 episodes per month",
-      "Spotify and Apple Podcasts keyword and category tuning",
-      "Monthly performance report",
+      "Audio editing for up to 4 episodes per month",
+      "Background noise reduction and voice clarity",
+      "Loudness leveling and mastering",
+      "Basic episode SEO (titles and descriptions)",
     ],
   },
   {
     id: "growth",
     tier: "Growth",
-    name: "Growth Promotion",
-    description: "Complete promotion across search, social and cross-promotion for growing shows.",
-    price: "$699",
+    name: "Growth Studio",
+    description: "Full production for growing shows publishing weekly or more.",
+    price: "$599",
     badge: "Most Popular Plan",
     cta: "Get Started",
     features: [
-      "Everything in Starter Growth",
-      "2 social clips or audiograms per episode",
-      "Guest booking and promo swaps with related shows",
-      "Multi-channel syndication and newsletter swaps",
-      "Monthly report with clear next steps",
+      "Full production for up to 8 episodes per month",
+      "Script and outline assistance",
+      "Sound design and music ducking",
+      "Multi-platform publishing (Spotify, Apple Podcasts, Libsyn and more)",
+      "Dynamic ad-slot setup (pre-roll, mid-roll, post-roll)",
     ],
   },
   {
     id: "full",
     tier: "Enterprise / Brand",
-    name: "Full-Cycle Campaign",
-    description: "White-glove launch and promotion management for brands, companies and podcast networks.",
-    price: "$1,499",
+    name: "Full-Service Brand",
+    description: "A dedicated production and growth team for brands and podcast networks.",
+    price: "$1,199",
     cta: "Inquire Now",
     features: [
-      "Show launch campaign: trailer, first episodes and launch-week promotion",
-      "Dedicated promotion manager and creative direction",
-      "Weekly social clips, guest booking and cross-promotion",
-      "Audio post-production and show branding support",
-      "Full analytics reporting across all platforms",
+      "Unlimited strategy consultations",
+      "Guest research and booking",
+      "Full production for every episode",
+      "Custom cover art and show branding",
+      "Dedicated growth management and episode SEO",
     ],
   },
 ];

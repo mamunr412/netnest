@@ -1,6 +1,6 @@
 export const site = {
   name: "NETNEST LLC",
-  tagline: "Podcast Marketing & Promotion Agency",
+  tagline: "Full-Service Podcast Production & Digital Media Studio",
   year: 2026,
   legalUpdated: "October 2026",
   entityType: "Limited Liability Company (LLC)",
@@ -23,9 +23,18 @@ export const mailto = `mailto:${site.email}`;
 export const tel = `tel:${site.phone.tel}`;
 
 export const navLinks = [
+  { href: "/services", label: "Services" },
+  { href: "/portfolio", label: "Featured Work" },
+  { href: "/pricing", label: "Pricing" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+];
+
+export const footerLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Featured Work" },
+  { href: "/pricing", label: "Pricing" },
   { href: "/reviews", label: "Reviews" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -34,5 +43,6 @@ export const navLinks = [
 export const legalLinks = [
   { href: "/privacy-policy", label: "Privacy Policy" },
   { href: "/terms-of-service", label: "Terms of Service" },
+  { href: "/refund-policy", label: "Refund Policy" },
   { href: "/copyright-dmca", label: "Copyright & DMCA" },
 ];

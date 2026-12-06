@@ -8,9 +8,9 @@ export default function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHead
           eyebrow="Why choose us"
-          title="The right partner for your podcast growth"
+          title="The right studio for your podcast"
           titleId="why-title"
-          description="Clear plans, honest reporting and promotion that follows platform rules."
+          description="Clear deliverables, studio-grade audio and distribution that follows platform rules."
         />
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {whyChooseUs.map((w) => (

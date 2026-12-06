@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import LegalPage from "@/components/sections/LegalPage";
 import { mailto, site } from "@/lib/site";
 
@@ -35,21 +36,27 @@ export default function TermsOfServicePage() {
         </p>
       </section>
       <section>
-        <h2>4. Limitation of Liability</h2>
+        <h2>4. Billing, Cancellations and Refunds</h2>
+        <p>
+          Billing, cancellations and refunds are governed by our <Link href="/refund-policy">Refund Policy</Link>.
+        </p>
+      </section>
+      <section>
+        <h2>5. Limitation of Liability</h2>
         <p>
           In no event shall {site.name}, its directors, or affiliates be liable for any indirect, incidental, or
           consequential damages resulting from your use of the website or digital media services.
         </p>
       </section>
       <section>
-        <h2>5. Governing Law</h2>
+        <h2>6. Governing Law</h2>
         <p>
           These Terms shall be governed and construed in accordance with the laws of the United States and the State
           of registration, without regard to conflict of law provisions.
         </p>
       </section>
       <section>
-        <h2>6. Contact Information</h2>
+        <h2>7. Contact Information</h2>
         <p>
           Inquiries regarding these Terms should be sent to <a href={mailto}>{site.email}</a>.
         </p>

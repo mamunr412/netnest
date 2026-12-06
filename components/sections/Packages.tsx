@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import SectionHead from "@/components/sections/SectionHead";
 import { packages } from "@/lib/content";
@@ -63,10 +64,10 @@ export default function Packages() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHead
-          eyebrow="Clear Retainer Pricing"
-          title="Transparent Promotion Packages"
+          eyebrow="Clear Monthly Pricing"
+          title="Transparent Pricing Plans"
           titleId="packages-title"
-          description="Predictable monthly promotion plans with clearly defined deliverables, monthly reporting and zero hidden agency fees."
+          description="Fixed monthly production packages with clearly defined deliverables. Prices in USD, billed monthly. Cancel anytime with 14 days&apos; written notice."
         />
         <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-3">
           {packages.map((p) => {
@@ -98,7 +99,7 @@ export default function Packages() {
                   <p className="mb-6 text-sm text-ink-soft">{p.description}</p>
                   <div className="mb-8 flex items-baseline gap-1 border-b border-line pb-6">
                     <span className="font-display text-4xl font-extrabold text-ink">{p.price}</span>
-                    <span className="text-sm text-ink-soft">/ month</span>
+                    <span className="text-sm text-ink-soft">/month</span>
                   </div>
                   <ul className={`mb-8 space-y-3.5 text-sm text-ink-soft`}>
                     {p.features.map((f) => (
@@ -121,6 +122,17 @@ export default function Packages() {
             );
           })}
         </div>
+        <p className="mt-8 text-center text-sm text-ink-soft">
+          See our{" "}
+          <Link href="/refund-policy" className="font-semibold text-brand-600 hover:underline">
+            Refund Policy
+          </Link>{" "}
+          and{" "}
+          <Link href="/terms-of-service" className="font-semibold text-brand-600 hover:underline">
+            Terms of Service
+          </Link>
+          .
+        </p>
       </div>
 
       {selected && (
@@ -148,7 +160,7 @@ export default function Packages() {
             </button>
             <span className="text-xs font-semibold uppercase tracking-widest text-brand-600">Onboarding</span>
             <h3 id="booking-title" className="mb-2 mt-1 font-display text-2xl font-bold text-ink">
-              Reserve Your Promotion Slot
+              Book Your Production Package
             </h3>
             <p className="mb-6 rounded-lg border border-brand-500/20 bg-brand-50 px-3.5 py-2 text-sm font-medium text-brand-700">
               Selected: {selected.name} ({selected.price}/month)

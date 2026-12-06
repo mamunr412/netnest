@@ -16,7 +16,7 @@ const tints = [
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About NETNEST LLC, a registered US digital media agency led by Shariear Mahabub Shipon: mission, vision, services, business entity details and team.",
+    "About NETNEST LLC, a registered US media and podcast production company led by Shariear Mahabub Shipon: mission, vision, services, business entity details and team.",
 };
 
 export default function AboutPage() {
@@ -58,7 +58,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <h2 id="entity-title" className="font-display text-3xl font-bold text-ink">About the Entity &amp; Team</h2>
             <p className="text-base leading-relaxed text-ink-soft">
-              {site.name} is a registered United States digital media agency. Founded and led by audio production
+              {site.name} is a registered United States media and podcast production company. Founded and led by audio production
               specialist and digital growth strategist {site.founder.name}, our boutique studio operates with a
               focused, hands-on approach. We collaborate directly with independent podcasters, enterprise clients, and
               content networks to manage production pipelines, optimize audio catalogs, and ensure seamless delivery

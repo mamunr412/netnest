@@ -6,9 +6,9 @@ import Packages from "@/components/sections/Packages";
 import AboutContact from "@/components/sections/AboutContact";
 
 export const metadata: Metadata = {
-  title: { absolute: "NETNEST LLC | Podcast Marketing & Promotion Agency" },
+  title: { absolute: "NETNEST LLC | Full-Service Podcast Production & Digital Media Studio" },
   description:
-    "NETNEST LLC is a US podcast marketing and promotion agency helping podcasters grow on Spotify, Apple Podcasts, YouTube and social media with organic, data-driven promotion.",
+    "NETNEST LLC is a US-registered podcast production studio offering end-to-end production, audio engineering and mastering, and multi-platform distribution for brands and creators.",
 };
 
 export default function HomePage() {

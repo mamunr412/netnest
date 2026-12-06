@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
-import { legalLinks, mailto, navLinks, site, tel } from "@/lib/site";
+import { footerLinks, legalLinks, mailto, site, tel } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -26,7 +26,7 @@ export default function Footer() {
           <div>
             <h2 className="mb-3 text-xs font-semibold uppercase tracking-widest text-brand-300">Pages</h2>
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-white/70 sm:text-sm">
-              {navLinks.map((l) => (
+              {footerLinks.map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className="transition-colors hover:text-white">
                     {l.label}
@@ -50,9 +50,9 @@ export default function Footer() {
         </div>
         <div className="flex flex-col items-center justify-between gap-4 pt-6 text-xs text-white/60 sm:flex-row">
           <p>
-            &copy; {site.year} {site.name}. All Rights Reserved.
+            &copy; {site.year} {site.name}. All rights reserved.
           </p>
-          <p>Podcast Marketing &amp; Promotion for Spotify, Apple Podcasts and YouTube.</p>
+          <p>Podcast production, audio engineering and distribution.</p>
         </div>
       </div>
     </footer>

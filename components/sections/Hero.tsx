@@ -7,27 +7,26 @@ export default function Hero() {
       <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-ink-soft sm:text-sm">
           <span className="h-2 w-2 animate-pulse rounded-full bg-brand-500" aria-hidden="true"></span>
-          <span>US-Registered Podcast Marketing Agency</span>
+          <span>US-Registered Podcast Production Studio</span>
         </div>
         <h1
           id="hero-title"
           className="gradient-text mx-auto mb-6 max-w-4xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl"
         >
-          Podcast Marketing &amp; Promotion Agency
+          Full-Service Podcast Production &amp; Digital Media Studio
         </h1>
         <p className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg lg:text-xl">
-          We help podcasters reach new listeners on Spotify, Apple Podcasts, YouTube and social media through
-          organic, data-driven promotion.
+          End-to-end podcast production, audio engineering and multi-platform distribution for brands and creators.
         </p>
         <div className="mb-16 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Link
-            href="/#packages"
+            href="/pricing"
             className="w-full rounded-xl bg-brand-600 px-8 py-4 text-center text-base font-semibold text-white shadow-xl shadow-brand-600/20 transition-all hover:bg-brand-700 sm:w-auto"
           >
-            Explore Promotion Packages
+            Explore Production Packages
           </Link>
           <Link
-            href="/#originals"
+            href="/#featured-work"
             className="flex w-full items-center justify-center gap-2 rounded-xl border border-ink bg-transparent px-8 py-4 text-base font-semibold text-ink transition-all hover:bg-ink hover:text-white sm:w-auto"
           >
             <svg className="h-5 w-5 text-brand-600" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
@@ -37,7 +36,7 @@ export default function Hero() {
                 clipRule="evenodd"
               />
             </svg>
-            <span>Hear Our Client Shows</span>
+            <span>Hear Our Work</span>
           </Link>
         </div>
         <ul
