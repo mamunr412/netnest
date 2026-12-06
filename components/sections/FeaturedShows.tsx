@@ -33,6 +33,7 @@ export default function FeaturedShows() {
             <p className="mb-6 text-sm leading-relaxed text-ink-soft">{s.text}</p>
           </div>
 
+          {s.spotify && (
           <div>
             <iframe
               src={`https://open.spotify.com/embed/show/${spotifyId(s.spotify)}?utm_source=generator&theme=0`}
@@ -52,6 +53,7 @@ export default function FeaturedShows() {
               Listen on Spotify<span className="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
+          )}
         </article>
       ))}
     </div>

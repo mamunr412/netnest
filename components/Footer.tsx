@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import PaymentIcons from "@/components/PaymentIcons";
 import { footerLinks, legalLinks, mailto, site, tel } from "@/lib/site";
 
 export default function Footer() {
@@ -48,10 +49,11 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="flex flex-col items-center justify-between gap-4 pt-6 text-xs text-white/60 sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 pt-6 text-xs text-white/60 md:flex-row">
           <p>
             &copy; {site.year} {site.name}. All rights reserved.
           </p>
+          <PaymentIcons />
           <p>Podcast production, audio engineering and distribution.</p>
         </div>
       </div>

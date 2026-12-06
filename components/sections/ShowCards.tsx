@@ -1,7 +1,6 @@
 import Reveal from "@/components/Reveal";
 import { shows } from "@/lib/content";
-
-type Show = (typeof shows)[number];
+import type { Show } from "@/lib/content";
 
 const covers = [
   "from-navy-900 to-navy-800",
@@ -55,7 +54,7 @@ export function ShowRows() {
               {s.title}
             </h2>
             <p className="mb-6 text-sm leading-relaxed text-ink-soft sm:text-base">{s.text}</p>
-            <SpotifyLink href={s.spotify} />
+            {s.spotify && <SpotifyLink href={s.spotify} />}
           </div>
         </Reveal>
       ))}
