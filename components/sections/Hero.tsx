@@ -7,16 +7,16 @@ export default function Hero() {
       <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-ink-soft sm:text-sm">
           <span className="h-2 w-2 animate-pulse rounded-full bg-brand-500" aria-hidden="true"></span>
-          <span>US-Registered Podcast Production Studio</span>
+          <span>US-Registered Podcast Production &amp; Digital Media Agency</span>
         </div>
         <h1
           id="hero-title"
           className="gradient-text mx-auto mb-6 max-w-4xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl"
         >
-          Full-Service Podcast Production &amp; Digital Media Studio
+          Broadcast-Grade Podcast Production &amp; Digital Audio Publishing
         </h1>
         <p className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg lg:text-xl">
-          End-to-end podcast production, audio engineering and multi-platform distribution for brands and creators.
+          From concept scripting and 48kHz multi-track studio mastering to dynamic ad architecture and multi-platform RSS publishing on Apple Podcasts &amp; Spotify.
         </p>
         <div className="mb-16 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Link
@@ -36,7 +36,7 @@ export default function Hero() {
                 clipRule="evenodd"
               />
             </svg>
-            <span>Hear Our Work</span>
+            <span>Listen to Our Shows</span>
           </Link>
         </div>
         <ul

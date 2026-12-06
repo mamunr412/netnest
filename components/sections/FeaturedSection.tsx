@@ -14,14 +14,14 @@ export default function FeaturedSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-14 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <Eyebrow tone="navy">Featured Work</Eyebrow>
+            <Eyebrow tone="navy">Studio Portfolio</Eyebrow>
             <h2 id="featured-work-title" className="mt-2 font-display text-3xl font-bold text-ink sm:text-4xl">
-              Featured Work
+              Featured Podcast Productions
             </h2>
           </div>
           <div className="max-w-md">
             <p className="text-sm text-ink-soft sm:text-base">
-              Listen to shows we have worked on, played right here from Spotify.
+              Example productions showcasing our vocal clarity, cinematic scoring, and narrative pacing.
             </p>
             <Link href="/portfolio" className="mt-2 inline-block text-sm font-semibold text-brand-600 hover:underline">
               View all featured work

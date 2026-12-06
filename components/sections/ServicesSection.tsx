@@ -13,10 +13,10 @@ export default function ServicesSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHead
-          eyebrow="What We Do"
-          title="Core Production Services"
+          eyebrow="Core Capabilities"
+          title="End-to-End Audio &amp; Show Production"
           titleId="services-title"
-          description="From scripting and recording to mastering and distribution, one team handles production so hosts, brands and creators can focus on their message."
+          description="We handle the technical, creative, and editorial heavy lifting so brands, executives, and creators can publish consistent, studio-grade shows."
         />
         <ServicesGrid />
         <div className="mt-10 text-center">

@@ -1,8 +1,8 @@
 export const services = [
-  { title: "End-to-End Podcast Production", text: "Concept development, scripting, voice production and complete episode creation, from first idea to finished show." },
-  { title: "Audio Engineering & Mastering", text: "Background noise removal, voice clarity, sound design and background music balancing (music ducking), mastered to platform loudness standards." },
-  { title: "Multi-Platform Distribution & RSS Management", text: "Feed setup on Spotify, Apple Podcasts, Libsyn, Spreaker and Podbean, plus dynamic ad-slot configuration (pre-roll, mid-roll, post-roll)." },
-  { title: "Podcast SEO & Organic Growth", text: "Episode title and description optimization for search on every major platform, building a real, organic audience." },
+  { title: "Show Concept & Script Development", text: "Format architecture, episode outlines, narrative hooks, and guest interview research briefs structured to keep listeners engaged from cold open to outro." },
+  { title: "Studio Audio Engineering & Mastering", text: "Multi-track vocal leveling, spectral noise reduction, filler-word cleanup, custom sound design, and -16 LUFS broadcast loudness mastering." },
+  { title: "Dynamic Ad Integration & Monetization Setup", text: "Technical configuration of pre-roll, mid-roll, and post-roll dynamic ad markers, host-read sponsor spot production, and RSS monetization readiness." },
+  { title: "Multi-Platform Publishing & Show Notes", text: "Complete RSS feed management, ID3 metadata encoding, episode cover art formatting, timestamped show notes, and syndication to Apple Podcasts & Spotify." },
 ];
 
 export const process = [
@@ -21,27 +21,26 @@ export const whyChooseUs = [
   { title: "Registered US business", text: "NETNEST LLC, with a registered US office and written agreements." },
 ];
 
-export const shows = [
+export type Show = { id: string; category: string; title: string; text: string; spotify?: string };
+
+export const shows: Show[] = [
   {
-    id: "almost-tomorrow",
-    category: "History",
-    title: "Almost Tomorrow",
-    text: "Stories set just past the edge of today, exploring the near future, the choices that shape it, and the people living through the change.",
-    spotify: "https://open.spotify.com/show/7hENrttOg9MuNCJXYixPSW",
+    id: "the-paper-billionaire",
+    category: "Investigative Business",
+    title: "The Paper Billionaire: Inside Corporate Fraud and Chaos",
+    text: "An investigative documentary series unpacking high-stakes Silicon Valley collapses, forensic accounting trails, and executive whistleblowers.",
   },
   {
-    id: "jaxon-ember-loves-adventure",
-    category: "History/Adventure",
-    title: "Jaxon Ember Loves Adventure",
-    text: "Join Jaxon Ember on imaginative adventures full of exploration, courage, and curiosity: story-driven episodes for young listeners and their families.",
-    spotify: "https://open.spotify.com/show/4xC8wCn48qEmnPGJS9tPqk",
+    id: "deep-dive-with-unstoppable",
+    category: "Leadership & Growth",
+    title: "Deep Dive with UnStoppable",
+    text: "Long-form studio conversations with operators, venture builders, and elite performers scaling resilient global organizations.",
   },
   {
-    id: "syllabus-survival",
-    category: "Education",
-    title: "Syllabus Survival",
-    text: "Honest advice for getting through school: study strategies, time management, and real talk to help students survive the syllabus and thrive beyond it.",
-    spotify: "https://open.spotify.com/show/5NF4EwafPqk0fNx06NXXjo",
+    id: "soulfood-and-lemonade",
+    category: "Culture & Storytelling",
+    title: "Soulfood & Lemonade: After Hours",
+    text: "Warm roundtable storytelling blending independent music curation, creative entrepreneurship, and modern American cultural commentary.",
   },
 ];
 
@@ -79,9 +78,9 @@ export const vision =
   "To be the production studio independent creators and brands trust most: one team that takes a show from idea to published episode, with studio-grade audio and clear, fixed-price packages.";
 
 export const heroStats = [
-  { value: "End-to-End", label: "From concept to published episode", tone: "text-brand-600" },
-  { value: "Studio-Grade Audio", label: "Noise removal, mixing & mastering", tone: "text-navy-900" },
-  { value: "Multi-Platform", label: "Spotify, Apple Podcasts, Libsyn & more", tone: "text-ink" },
+  { value: "48kHz / 24-Bit", label: "Broadcast LUFS Studio Mastering", tone: "text-brand-600" },
+  { value: "Turnkey Workflow", label: "Script, Sound Design & Post-Production", tone: "text-navy-900" },
+  { value: "Global RSS Sync", label: "Spotify, Apple Podcasts & YouTube", tone: "text-ink" },
 ];
 
 export type Package = {
@@ -99,46 +98,45 @@ export const packages: Package[] = [
   {
     id: "starter",
     tier: "Starter",
-    name: "Starter Edit",
-    description: "For hosts who record their own episodes and need clean, professional editing.",
+    name: "Starter Edit & Mix",
+    description: "Ideal for solo hosts who record raw audio and need clean post-production.",
     price: "$299",
     cta: "Get Started",
     features: [
-      "Audio editing for up to 4 episodes per month",
-      "Background noise reduction and voice clarity",
-      "Loudness leveling and mastering",
-      "Basic episode SEO (titles and descriptions)",
+      "Up to 4 edited episodes per month (up to 45 mins each)",
+      "Background noise cleanup, EQ & vocal compression",
+      "Broadcast loudness mastering (-16 LUFS)",
+      "ID3 metadata tagging & scheduled RSS upload",
     ],
   },
   {
     id: "growth",
     tier: "Growth",
-    name: "Growth Studio",
-    description: "Full production for growing shows publishing weekly or more.",
-    price: "$599",
-    badge: "Most Popular Plan",
+    name: "Growth Studio Production",
+    description: "Complete editorial, sound design, and multi-channel publishing for growing shows.",
+    price: "$699",
+    badge: "Most Popular Studio Plan",
     cta: "Get Started",
     features: [
-      "Full production for up to 8 episodes per month",
-      "Script and outline assistance",
-      "Sound design and music ducking",
-      "Multi-platform publishing (Spotify, Apple Podcasts, Libsyn and more)",
-      "Dynamic ad-slot setup (pre-roll, mid-roll, post-roll)",
+      "4 full-service episodes per month (up to 60 mins each)",
+      "Episode script polishing & structured run-of-show",
+      "Custom intro/outro sound design & licensed music",
+      "Dynamic ad slot prep (pre-roll, mid-roll, post-roll)",
+      "SEO show notes, transcripts & 2 audiogram clips/ep",
     ],
   },
   {
     id: "full",
     tier: "Enterprise / Brand",
-    name: "Full-Service Brand",
-    description: "A dedicated production and growth team for brands and podcast networks.",
-    price: "$1,199",
+    name: "Full-Cycle Branded Podcast",
+    description: "White-glove end-to-end show management for companies and media networks.",
+    price: "$1,499",
     cta: "Inquire Now",
     features: [
-      "Unlimited strategy consultations",
-      "Guest research and booking",
-      "Full production for every episode",
-      "Custom cover art and show branding",
-      "Dedicated growth management and episode SEO",
+      "End-to-end show launch, creative direction & management",
+      "Guest coordination, pre-interviews & full episode scripting",
+      "Multi-track studio audio + 4K video podcast sync",
+      "Dedicated producer & full multi-platform distribution",
     ],
   },
 ];

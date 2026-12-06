@@ -64,10 +64,10 @@ export default function Packages() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHead
-          eyebrow="Clear Monthly Pricing"
-          title="Transparent Pricing Plans"
+          eyebrow="Clear Retainer &amp; Project Pricing"
+          title="Transparent Production Packages"
           titleId="packages-title"
-          description="Fixed monthly production packages with clearly defined deliverables. Prices in USD, billed monthly. Cancel anytime with 14 days&apos; written notice."
+          description="Predictable monthly production retainers with clearly defined deliverables, broadcast turnaround times, and zero hidden agency fees."
         />
         <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-3">
           {packages.map((p) => {
