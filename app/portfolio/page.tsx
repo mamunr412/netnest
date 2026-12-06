@@ -13,8 +13,8 @@ export default function PortfolioPage() {
   return (
     <>
       <PageHero title="Client shows" subtitle="Podcasts we promote for our clients." />
-      <section className="section tight-top" aria-label="Client shows">
-        <div className="container">
+      <section className="py-14 sm:py-20" aria-label="Client shows">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ShowRows />
         </div>
       </section>

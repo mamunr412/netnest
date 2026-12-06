@@ -18,8 +18,8 @@ export default function ServicesPage() {
         title="Podcast marketing services"
         subtitle="Promotion and audience growth for podcasts on every major platform."
       />
-      <section className="section tight-top" aria-label="Services">
-        <div className="container">
+      <section className="py-14 sm:py-20" aria-label="Services">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ServicesGrid />
         </div>
       </section>

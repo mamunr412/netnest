@@ -1,63 +1,56 @@
 import Link from "next/link";
-import Eyebrow from "@/components/sections/Eyebrow";
-import { platformChips } from "@/lib/content";
+import { heroStats } from "@/lib/content";
 
 export default function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title">
-      <div className="container hero-grid">
-        <div>
-          <Eyebrow>Podcast Marketing Agency</Eyebrow>
-          <h1 id="hero-title">
-            Podcast Marketing &amp; <em>Promotion</em> Agency
-          </h1>
-          <p className="hero-sub">
-            We help podcasters reach new listeners on Spotify, Apple Podcasts, YouTube and social media through
-            organic, data-driven promotion.
-          </p>
-          <div className="btn-row">
-            <Link className="btn btn-primary" href="/services">
-              View services
-            </Link>
-            <Link className="btn btn-ghost" href="/contact">
-              Talk to us
-            </Link>
-          </div>
-          <ul className="chips" aria-label="Platforms">
-            {platformChips.map((c) => (
-              <li className="chip" key={c}>
-                {c}
-              </li>
-            ))}
-          </ul>
+    <section className="hero-glow relative overflow-hidden pb-20 pt-20 sm:pb-28 sm:pt-28" aria-labelledby="hero-title">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-ink-soft sm:text-sm">
+          <span className="h-2 w-2 animate-pulse rounded-full bg-brand-500" aria-hidden="true"></span>
+          <span>US-Registered Podcast Marketing Agency</span>
         </div>
-        <div className="hero-art">
-          <svg viewBox="0 0 520 520" role="img" aria-label="Decorative concentric arcs and sound wave bars">
-            <g fill="none" strokeLinecap="round">
-              <path d="M40 330a220 220 0 0 1 440 0" stroke="#0A1F44" strokeWidth="14" />
-              <path d="M90 330a170 170 0 0 1 340 0" stroke="#009092" strokeWidth="14" />
-              <path d="M140 330a120 120 0 0 1 240 0" stroke="#0A1F44" strokeWidth="14" opacity=".55" />
-              <path d="M190 330a70 70 0 0 1 140 0" stroke="#009092" strokeWidth="14" opacity=".7" />
-            </g>
-            <circle cx="260" cy="330" r="22" fill="#0E1A2E" />
-            <g fill="#0A1F44">
-              <rect x="40" y="380" width="14" height="40" rx="7" />
-              <rect x="72" y="365" width="14" height="70" rx="7" fill="#009092" />
-              <rect x="104" y="385" width="14" height="30" rx="7" />
-              <rect x="136" y="355" width="14" height="90" rx="7" />
-              <rect x="168" y="375" width="14" height="50" rx="7" fill="#009092" />
-              <rect x="200" y="350" width="14" height="100" rx="7" />
-              <rect x="232" y="372" width="14" height="56" rx="7" />
-              <rect x="264" y="345" width="14" height="110" rx="7" fill="#009092" />
-              <rect x="296" y="368" width="14" height="64" rx="7" />
-              <rect x="328" y="352" width="14" height="96" rx="7" />
-              <rect x="360" y="380" width="14" height="40" rx="7" fill="#009092" />
-              <rect x="392" y="360" width="14" height="80" rx="7" />
-              <rect x="424" y="383" width="14" height="34" rx="7" />
-              <rect x="456" y="372" width="14" height="56" rx="7" fill="#009092" />
-            </g>
-          </svg>
+        <h1
+          id="hero-title"
+          className="gradient-text mx-auto mb-6 max-w-4xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl"
+        >
+          Podcast Marketing &amp; Promotion Agency
+        </h1>
+        <p className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg lg:text-xl">
+          We help podcasters reach new listeners on Spotify, Apple Podcasts, YouTube and social media through
+          organic, data-driven promotion.
+        </p>
+        <div className="mb-16 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <Link
+            href="/#packages"
+            className="w-full rounded-xl bg-brand-600 px-8 py-4 text-center text-base font-semibold text-white shadow-xl shadow-brand-600/20 transition-all hover:bg-brand-700 sm:w-auto"
+          >
+            Explore Promotion Packages
+          </Link>
+          <Link
+            href="/#originals"
+            className="flex w-full items-center justify-center gap-2 rounded-xl border border-ink bg-transparent px-8 py-4 text-base font-semibold text-ink transition-all hover:bg-ink hover:text-white sm:w-auto"
+          >
+            <svg className="h-5 w-5 text-brand-600" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+              <path
+                fillRule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"
+                clipRule="evenodd"
+              />
+            </svg>
+            <span>Hear Our Client Shows</span>
+          </Link>
         </div>
+        <ul
+          className="mx-auto grid max-w-4xl grid-cols-1 gap-4 border-t border-line pt-8 sm:grid-cols-3"
+          aria-label="Highlights"
+        >
+          {heroStats.map((s) => (
+            <li key={s.value} className="rounded-2xl border border-line bg-white p-4 shadow-sm shadow-navy-950/5">
+              <div className={`font-display text-xl font-bold sm:text-2xl ${s.tone}`}>{s.value}</div>
+              <div className="mt-1 text-xs text-ink-soft sm:text-sm">{s.label}</div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

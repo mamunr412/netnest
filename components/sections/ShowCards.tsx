@@ -1,65 +1,64 @@
-import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { shows } from "@/lib/content";
 
 type Show = (typeof shows)[number];
 
+const covers = [
+  "from-navy-900 to-navy-800",
+  "from-brand-700 to-brand-600",
+  "from-navy-950 to-navy-900",
+];
+
 function Cover({ show, index }: { show: Show; index: number }) {
   return (
-    <div className={`cover cover--${index}`} aria-hidden="true">
-      <span className="cover__cat">{show.category}</span>
-      <span className="cover__title">{show.title}</span>
+    <div
+      className={`flex h-44 w-full flex-col justify-between rounded-xl bg-gradient-to-br p-5 text-white ${covers[index % covers.length]}`}
+      aria-hidden="true"
+    >
+      <span className="self-start rounded-md bg-white/15 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider">
+        {show.category}
+      </span>
+      <span className="font-display text-xl font-extrabold leading-tight text-white">{show.title}</span>
     </div>
   );
 }
 
-function SpotifyLink({ href, small }: { href: string; small?: boolean }) {
+function SpotifyLink({ href }: { href: string }) {
   return (
-    <a className={`btn btn-primary${small ? " btn-sm" : ""}`} href={href} target="_blank" rel="noopener">
+    <a
+      className="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-600/20 transition-all hover:bg-brand-700"
+      href={href}
+      target="_blank"
+      rel="noopener"
+    >
       Listen on Spotify<span className="sr-only"> (opens in a new tab)</span>
     </a>
-  );
-}
-
-/** Compact cards used on the home page. */
-export function ShowCards() {
-  return (
-    <div className="grid-3">
-      {shows.map((s, i) => (
-        <Reveal as="article" className="card" key={s.id}>
-          <Cover show={s} index={i} />
-          <span className="show-cat">{s.category}</span>
-          <h3>{s.title}</h3>
-          <p>{s.text}</p>
-          <div className="show-links">
-            <SpotifyLink href={s.spotify} small />
-            <Link className="btn btn-ghost btn-sm" href={`/portfolio#${s.id}`}>
-              View details
-            </Link>
-          </div>
-        </Reveal>
-      ))}
-    </div>
   );
 }
 
 /** Full-width rows used on the portfolio page. */
 export function ShowRows() {
   return (
-    <>
+    <div className="space-y-8">
       {shows.map((s, i) => (
-        <Reveal as="section" className="show-row" id={s.id} aria-labelledby={`${s.id}-title`} key={s.id}>
+        <Reveal
+          as="section"
+          className="grid scroll-mt-24 items-center gap-8 rounded-2xl border border-line bg-white p-6 shadow-sm shadow-navy-950/5 transition-all hover:border-brand-500/40 hover:shadow-md sm:p-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]"
+          id={s.id}
+          aria-labelledby={`${s.id}-title`}
+          key={s.id}
+        >
           <Cover show={s} index={i} />
           <div>
-            <span className="show-cat">{s.category}</span>
-            <h2 id={`${s.id}-title`}>{s.title}</h2>
-            <p>{s.text}</p>
-            <div className="show-links">
-              <SpotifyLink href={s.spotify} />
-            </div>
+            <span className="text-xs font-semibold uppercase tracking-widest text-brand-600">{s.category}</span>
+            <h2 id={`${s.id}-title`} className="mb-3 mt-2 font-display text-2xl font-bold text-ink">
+              {s.title}
+            </h2>
+            <p className="mb-6 text-sm leading-relaxed text-ink-soft sm:text-base">{s.text}</p>
+            <SpotifyLink href={s.spotify} />
           </div>
         </Reveal>
       ))}
-    </>
+    </div>
   );
 }
