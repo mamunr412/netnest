@@ -122,10 +122,13 @@ export default function Packages() {
             );
           })}
         </div>
-        <p className="mt-8 text-center text-sm text-ink-soft">
+        <p className="mt-10 text-center text-sm font-medium text-ink">
+          Custom invoices and secure payment links are issued upon project confirmation.
+        </p>
+        <p className="mt-3 text-center text-sm text-ink-soft">
           See our{" "}
           <Link href="/refund-policy" className="font-semibold text-brand-600 hover:underline">
-            Refund Policy
+            Refund &amp; Cancellation Policy
           </Link>{" "}
           and{" "}
           <Link href="/terms-of-service" className="font-semibold text-brand-600 hover:underline">

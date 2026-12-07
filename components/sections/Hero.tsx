@@ -7,13 +7,13 @@ export default function Hero() {
       <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-ink-soft sm:text-sm">
           <span className="h-2 w-2 animate-pulse rounded-full bg-brand-500" aria-hidden="true"></span>
-          <span>US-Registered Podcast Production &amp; Digital Media Agency</span>
+          <span>US-Registered Podcast Production &amp; Digital Media Studio</span>
         </div>
         <h1
           id="hero-title"
           className="gradient-text mx-auto mb-6 max-w-4xl font-display text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl"
         >
-          Broadcast-Grade Podcast Production &amp; Digital Audio Publishing
+          Full-Service Podcast Production &amp; Digital Media Studio
         </h1>
         <p className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg lg:text-xl">
           From concept scripting and 48kHz multi-track studio mastering to dynamic ad architecture and multi-platform RSS publishing on Apple Podcasts &amp; Spotify.

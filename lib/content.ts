@@ -57,9 +57,9 @@ export const reviews = [
 ];
 
 export const team = [
-  { name: "Jhon Auther", role: "Podcast Promotion Expert", initials: "JA", tint: 1 },
-  { name: "Shohagata", role: "Podcast Promotion Expert", initials: "S", tint: 0 },
-  { name: "Eric Rayan", role: "Podcast Promotion Expert", initials: "ER", tint: 1 },
+  { name: "Jhon Auther", role: "Senior Audio Engineer", initials: "JA", tint: 1 },
+  { name: "Shohagata", role: "Podcast Producer", initials: "S", tint: 0 },
+  { name: "Eric Rayan", role: "Distribution & Publishing Specialist", initials: "ER", tint: 1 },
 ];
 
 export const aboutBullets = [
@@ -98,45 +98,43 @@ export const packages: Package[] = [
   {
     id: "starter",
     tier: "Starter",
-    name: "Starter Edit & Mix",
+    name: "Starter Edit",
     description: "Ideal for solo hosts who record raw audio and need clean post-production.",
     price: "$299",
     cta: "Get Started",
     features: [
-      "Up to 4 edited episodes per month (up to 45 mins each)",
-      "Background noise cleanup, EQ & vocal compression",
-      "Broadcast loudness mastering (-16 LUFS)",
-      "ID3 metadata tagging & scheduled RSS upload",
+      "4 Episodes Audio Editing",
+      "Noise Reduction & Mastering",
+      "Basic Episode SEO",
     ],
   },
   {
     id: "growth",
     tier: "Growth",
-    name: "Growth Studio Production",
+    name: "Growth Studio",
     description: "Complete editorial, sound design, and multi-channel publishing for growing shows.",
-    price: "$699",
+    price: "$599",
     badge: "Most Popular Studio Plan",
     cta: "Get Started",
     features: [
-      "4 full-service episodes per month (up to 60 mins each)",
-      "Episode script polishing & structured run-of-show",
-      "Custom intro/outro sound design & licensed music",
-      "Dynamic ad slot prep (pre-roll, mid-roll, post-roll)",
-      "SEO show notes, transcripts & 2 audiogram clips/ep",
+      "8 Episodes Full Production",
+      "Script Assistance",
+      "Multi-Platform RSS Distribution",
+      "Dynamic Ad Setup",
     ],
   },
   {
     id: "full",
     tier: "Enterprise / Brand",
-    name: "Full-Cycle Branded Podcast",
+    name: "Full-Service Brand",
     description: "White-glove end-to-end show management for companies and media networks.",
-    price: "$1,499",
+    price: "$1,199",
     cta: "Inquire Now",
     features: [
-      "End-to-end show launch, creative direction & management",
-      "Guest coordination, pre-interviews & full episode scripting",
-      "Multi-track studio audio + 4K video podcast sync",
-      "Dedicated producer & full multi-platform distribution",
+      "End-to-End Episode Production",
+      "Guest Booking & Outreach",
+      "Custom Cover Art",
+      "Dedicated Growth Management",
     ],
   },
 ];

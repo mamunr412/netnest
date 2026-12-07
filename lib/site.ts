@@ -43,6 +43,6 @@ export const footerLinks = [
 export const legalLinks = [
   { href: "/privacy-policy", label: "Privacy Policy" },
   { href: "/terms-of-service", label: "Terms of Service" },
-  { href: "/refund-policy", label: "Refund Policy" },
+  { href: "/refund-policy", label: "Refund & Cancellation Policy" },
   { href: "/copyright-dmca", label: "Copyright & DMCA" },
 ];

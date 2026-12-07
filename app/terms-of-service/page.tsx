@@ -22,7 +22,7 @@ export default function TermsOfServicePage() {
       <section>
         <h2>2. Scope of Production Services</h2>
         <p>
-          Deliverables are governed by the selected monthly retainer package (Starter, Growth, or Full-Cycle) or
+          Deliverables are governed by the selected monthly retainer package (Starter Edit, Growth Studio, or Full-Service Brand) or
           custom Statement of Work (SOW), including episode counts, editing turnaround, and RSS publishing.
         </p>
       </section>
@@ -43,7 +43,7 @@ export default function TermsOfServicePage() {
       <section>
         <h2>5. Billing, Cancellations and Refunds</h2>
         <p>
-          Billing, cancellations and refunds are governed by our <Link href="/refund-policy">Refund Policy</Link>.
+          Billing, cancellations and refunds are governed by our <Link href="/refund-policy">Refund &amp; Cancellation Policy</Link>.
         </p>
       </section>
       <section>

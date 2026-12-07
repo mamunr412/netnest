@@ -16,13 +16,13 @@ const tints = [
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About NETNEST LLC, a registered US media and podcast production company led by Shariear Mahabub Shipon: mission, vision, services, business entity details and team.",
+    "About NETNEST LLC, a US-registered Podcast Production & Digital Media Studio led by Shariear Mahabub Shipon: mission, vision, services, business entity details and team.",
 };
 
 export default function AboutPage() {
   return (
     <>
-      <PageHero title="Empowering Voices Through Digital Audio Excellence" />
+      <PageHero title="Podcast Production & Digital Media Studio" subtitle="Empowering voices through digital audio excellence." />
       <Reveal as="section" className="py-14 sm:py-20" aria-labelledby="mission-title">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 id="mission-title" className="sr-only">
