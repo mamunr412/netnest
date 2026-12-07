@@ -5,46 +5,66 @@ import { addressInline, mailto, site, tel } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Refund & Cancellation Policy",
   description:
-    "Refund and cancellation terms for NETNEST LLC monthly podcast production packages: cancellation notice, undelivered work, how to request a refund and contact.",
+    "Refund and cancellation terms for NETNEST LLC podcast production services: full refunds before production, partial refunds, non-refundable deliverables, monthly retainers, revisions and how to request a refund.",
 };
 
 export default function RefundPolicyPage() {
   return (
-    <LegalPage title="Refund & Cancellation Policy" updated={`Last updated: ${site.legalUpdated}`}>
+    <LegalPage title="Refund & Cancellation Policy" updated="Last Updated: December 6, 2026">
       <section>
-        <h2>1. Overview</h2>
         <p>
-          {site.name} maintains clear, milestone-based billing and refund terms for all monthly podcast production
-          retainers and custom studio projects.
+          At NETNEST LLC, we are committed to delivering high-quality podcast production, audio engineering, and digital
+          media services. Because our services involve dedicated creative labor and customized digital production, our
+          refund and cancellation terms are as follows:
         </p>
       </section>
       <section>
-        <h2>2. Monthly Retainers &amp; Cancellation</h2>
+        <h2>1. Eligibility for a Full Refund (Before Production Begins)</h2>
         <p>
-          Monthly production retainers may be cancelled at any time with 14 days&apos; written notice. Cancellation
-          takes effect at the end of the current billing cycle; no partial-month refunds are issued for work already
-          scheduled or delivered.
+          Clients may request a 100% full refund within 48 hours of payment, provided our production team has not yet
+          commenced work on the project.
         </p>
       </section>
       <section>
-        <h2>3. Undelivered Work</h2>
+        <h2>2. Partial Refunds (Work in Progress)</h2>
         <p>
-          If we are unable to deliver contracted episodes within the agreed turnaround, clients may request a
-          pro-rated refund for the undelivered portion within 30 days of the billing date.
+          If a cancellation request is made after production has started but prior to final delivery, NETNEST LLC will
+          calculate the completed portion and issue a partial refund for the remaining unutilized balance, minus a 15%
+          administrative fee.
         </p>
       </section>
       <section>
-        <h2>4. How to Request a Refund</h2>
+        <h2>3. Non-Refundable Services</h2>
         <p>
-          Email <a href={mailto}>{site.email}</a> with your invoice number. Approved refunds are returned to the
-          original payment method within 5&ndash;10 business days.
+          Once audio files, edited episodes, branding assets, or distribution setups have been delivered or published,
+          payments for those completed deliverables are non-refundable. Third-party expenses (hosting fees, licensed
+          music, paid placements) are also non-refundable.
         </p>
       </section>
       <section>
-        <h2>5. Contact Information</h2>
+        <h2>4. Monthly Retainers &amp; Subscriptions</h2>
         <p>
-          {site.name}, {addressInline}. Email: <a href={mailto}>{site.email}</a>. Phone:{" "}
-          <a href={tel}>{site.phone.display}</a>.
+          Clients may cancel ongoing monthly packages by providing written notice at least 7 days prior to the next
+          billing cycle. No partial refunds are issued for unused days within an active cycle.
+        </p>
+      </section>
+      <section>
+        <h2>5. Revisions</h2>
+        <p>
+          If a delivered asset does not meet agreed specifications, clients are entitled to up to two (2) rounds of
+          revisions at no additional cost within 7 days of delivery.
+        </p>
+      </section>
+      <section>
+        <h2>6. Contact for Refunds</h2>
+        <p>
+          Email <a href={mailto}>{site.email}</a> with your invoice number. Approved refunds are processed within 5 to 10
+          business days.
+        </p>
+      </section>
+      <section>
+        <p>
+          {site.name} | {addressInline} | Phone: <a href={tel}>{site.phone.display}</a>
         </p>
       </section>
     </LegalPage>

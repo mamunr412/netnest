@@ -20,11 +20,11 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "NETNEST LLC | Full-Service Podcast Production & Digital Media Studio",
+    default: "NETNEST LLC — Full-Service Podcast Production & Audio Studio",
     template: "%s | NETNEST LLC",
   },
   description:
-    "NETNEST LLC is a US-registered podcast production studio offering end-to-end production, audio engineering and mastering, and multi-platform distribution for brands and creators.",
+    "NETNEST LLC is a US-registered Podcast Production & Digital Media Studio offering end-to-end production, audio engineering and mastering, and multi-platform distribution for brands and creators.",
 };
 
 export const viewport: Viewport = {
