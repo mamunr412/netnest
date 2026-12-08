@@ -6,7 +6,7 @@ import { ShowRows } from "@/components/sections/ShowCards";
 export const metadata: Metadata = {
   title: "Featured Work",
   description:
-    "Featured podcast work from NETNEST LLC: The Paper Billionaire, Deep Dive with UnStoppable and Soulfood & Lemonade: After Hours.",
+    "Featured podcast work from NETNEST LLC: SoulFood and Lemonade, The Petty Murphy Project and Classic Jazz Visions with Michael Persico.",
 };
 
 export default function PortfolioPage() {
