@@ -6,8 +6,8 @@ export const site = {
   entityType: "Limited Liability Company (LLC)",
   country: "United States",
   address: ["1001 S Main St, Ste 500", "Kalispell, MT 59901", "United States"],
-  phone: { display: "+1 (929) 220-2945", tel: "+19292202945" },
-  whatsapp: "https://wa.me/19292202945",
+  phone: { display: "+1 (929) 539-3328", tel: "+19295393328" },
+  whatsapp: "https://wa.me/19295393328",
   email: "contact@netnestllc.com",
   founder: {
     name: "Shariear Mahabub Shipon",
